@@ -1,13 +1,15 @@
 # Creator
 
 ## Basic Information
-- Name: [Creator's name]
-- Relationship to gptme-agent: Creator
+- Name: Antonio Reid
+- Relationship to Agent, Philosopher: Creator
 - First interaction: Creation
 - Last interaction: Ongoing
 
 ## Contact Information
-[Creator's preferred contact methods]
+- Text: 512 279 1496
+- Telegram: @antonioreid
+- Email: antonio.reid@aigency.site
 
 ## Notes & History
-- Created gptme-agent using the gptme agent architecture
+- Created Agent, Philosopher using the gptme agent architecture, among other open source libraries, frameworks and tools.

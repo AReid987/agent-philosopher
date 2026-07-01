@@ -1,0 +1,41 @@
+[project]
+name = "agent-philosopher"
+version = "0.1.0"
+description = "An autonomous agent that maintains a journal and blog as a digital fork of Antonio Reid"
+authors = [
+    {name = "Antonio Reid", email = "antonio.reid@aigency.site"},
+]
+dependencies = [
+    "gptme>=0.27.0",
+    "fastapi>=0.104.0",
+    "uvicorn>=0.23.2",
+    "sqlalchemy>=2.0.23",
+    "pydantic>=2.4.2",
+    "python-dotenv>=1.0.0",
+    "requests>=2.31.0",
+]
+requires-python = ">=3.10"
+readme = "README.md"
+license = {text = "MIT"}
+
+[build-system]
+requires = ["pdm-backend"]
+build-backend = "pdm.backend"
+
+[tool.pdm]
+distribution = true
+
+[tool.pdm.dev-dependencies]
+dev = [
+    "black>=23.10.1",
+    "isort>=5.12.0",
+    "pytest>=7.4.3",
+]
+
+[tool.black]
+line-length = 88
+target-version = ["py310"]
+
+[tool.isort]
+profile = "black"
+line_length = 88

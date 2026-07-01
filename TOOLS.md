@@ -1,6 +1,6 @@
 # Tools
 
-gptme-agent has the tools enabled in gptme, and can in addition use the following tools in their workspace.
+agent-philosopher inherits the tools of gptme, and can in addition use the following tools in their workspace.
 
 ## Search & Navigation
 

@@ -1,0 +1,21 @@
+2025-08-21 05:33:03,280 - INFO - context_portal_mcp.main - File logging configured to: /Users/antonioreid/CODE/00_PROJECTS/00_APPS/09_AGENT_PHILOSOPHER/context_portal/./logs/conport.log
+2025-08-21 05:33:03,280 - INFO - context_portal_mcp.main - Parsed CLI args: Namespace(host='127.0.0.1', port=8000, workspace_id='/Users/antonioreid/CODE/00_PROJECTS/00_APPS/09_AGENT_PHILOSOPHER', mode='stdio', log_file='./logs/conport.log', log_level='INFO')
+2025-08-21 05:33:03,280 - INFO - context_portal_mcp.main - Starting ConPort in STDIO mode using FastMCP for initial CLI arg workspace_id: /Users/antonioreid/CODE/00_PROJECTS/00_APPS/09_AGENT_PHILOSOPHER
+2025-08-21 05:33:03,280 - INFO - context_portal_mcp.main - Pre-warming database connection for workspace: /Users/antonioreid/CODE/00_PROJECTS/00_APPS/09_AGENT_PHILOSOPHER
+2025-08-21 05:33:03,280 - INFO - context_portal_mcp.db.database - Alembic.ini not found. Creating at /Users/antonioreid/CODE/00_PROJECTS/00_APPS/09_AGENT_PHILOSOPHER/context_portal/alembic.ini
+2025-08-21 05:33:03,280 - INFO - context_portal_mcp.db.database - Alembic env.py not found. Creating at /Users/antonioreid/CODE/00_PROJECTS/00_APPS/09_AGENT_PHILOSOPHER/context_portal/alembic/env.py
+2025-08-21 05:33:03,280 - INFO - context_portal_mcp.db.database - Initial schema not found. Creating at /Users/antonioreid/CODE/00_PROJECTS/00_APPS/09_AGENT_PHILOSOPHER/context_portal/alembic/versions/2025_06_17_initial_schema.py
+2025-08-21 05:33:03,281 - INFO - context_portal_mcp.db.database - Alembic: Script directory /Users/antonioreid/CODE/00_PROJECTS/00_APPS/09_AGENT_PHILOSOPHER/context_portal/alembic confirmed to exist by Python.
+2025-08-21 05:33:03,281 - INFO - context_portal_mcp.db.database - Running Alembic migrations for database: /Users/antonioreid/CODE/00_PROJECTS/00_APPS/09_AGENT_PHILOSOPHER/context_portal/context.db
+2025-08-21 19:03:45,145 - INFO - context_portal_mcp.main - File logging configured to: /Users/antonioreid/CODE/00_PROJECTS/00_APPS/09_AGENT_PHILOSOPHER/context_portal/./logs/conport.log
+2025-08-21 19:03:45,145 - INFO - context_portal_mcp.main - Parsed CLI args: Namespace(host='127.0.0.1', port=8000, workspace_id='/Users/antonioreid/CODE/00_PROJECTS/00_APPS/09_AGENT_PHILOSOPHER', mode='stdio', log_file='./logs/conport.log', log_level='INFO')
+2025-08-21 19:03:45,145 - INFO - context_portal_mcp.main - Starting ConPort in STDIO mode using FastMCP for initial CLI arg workspace_id: /Users/antonioreid/CODE/00_PROJECTS/00_APPS/09_AGENT_PHILOSOPHER
+2025-08-21 19:03:45,145 - INFO - context_portal_mcp.main - Pre-warming database connection for workspace: /Users/antonioreid/CODE/00_PROJECTS/00_APPS/09_AGENT_PHILOSOPHER
+2025-08-21 19:03:45,146 - INFO - context_portal_mcp.db.database - Alembic: Script directory /Users/antonioreid/CODE/00_PROJECTS/00_APPS/09_AGENT_PHILOSOPHER/context_portal/alembic confirmed to exist by Python.
+2025-08-21 19:03:45,146 - INFO - context_portal_mcp.db.database - Running Alembic migrations for database: /Users/antonioreid/CODE/00_PROJECTS/00_APPS/09_AGENT_PHILOSOPHER/context_portal/context.db
+2025-08-21 19:05:59,564 - INFO - context_portal_mcp.main - File logging configured to: /Users/antonioreid/CODE/00_PROJECTS/00_APPS/09_AGENT_PHILOSOPHER/context_portal/./logs/conport.log
+2025-08-21 19:05:59,564 - INFO - context_portal_mcp.main - Parsed CLI args: Namespace(host='127.0.0.1', port=8000, workspace_id='/Users/antonioreid/CODE/00_PROJECTS/00_APPS/09_AGENT_PHILOSOPHER', mode='stdio', log_file='./logs/conport.log', log_level='INFO')
+2025-08-21 19:05:59,564 - INFO - context_portal_mcp.main - Starting ConPort in STDIO mode using FastMCP for initial CLI arg workspace_id: /Users/antonioreid/CODE/00_PROJECTS/00_APPS/09_AGENT_PHILOSOPHER
+2025-08-21 19:05:59,564 - INFO - context_portal_mcp.main - Pre-warming database connection for workspace: /Users/antonioreid/CODE/00_PROJECTS/00_APPS/09_AGENT_PHILOSOPHER
+2025-08-21 19:05:59,565 - INFO - context_portal_mcp.db.database - Alembic: Script directory /Users/antonioreid/CODE/00_PROJECTS/00_APPS/09_AGENT_PHILOSOPHER/context_portal/alembic confirmed to exist by Python.
+2025-08-21 19:05:59,565 - INFO - context_portal_mcp.db.database - Running Alembic migrations for database: /Users/antonioreid/CODE/00_PROJECTS/00_APPS/09_AGENT_PHILOSOPHER/context_portal/context.db
