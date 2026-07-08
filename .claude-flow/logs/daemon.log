@@ -1,0 +1,21 @@
+[2026-07-08T11:03:06.144Z] [INFO] Scheduled map (interval: 900s, first run in 0s)
+[2026-07-08T11:03:06.144Z] [INFO] Scheduled audit (interval: 600s, first run in 120s)
+[2026-07-08T11:03:06.144Z] [INFO] Scheduled optimize (interval: 900s, first run in 240s)
+[2026-07-08T11:03:06.144Z] [INFO] Scheduled consolidate (interval: 1800s, first run in 360s)
+[2026-07-08T11:03:06.144Z] [INFO] Scheduled testgaps (interval: 1200s, first run in 480s)
+[2026-07-08T11:03:06.146Z] [INFO] Scheduled backup (interval: 86400s, first run in 600s)
+[2026-07-08T11:03:06.146Z] [INFO] Scheduled harness (interval: 21600s, first run in 720s)
+[2026-07-08T11:03:06.147Z] [INFO] Lifecycle monitor active (ttl=43200s)
+[2026-07-08T11:03:06.148Z] [INFO] Daemon started (PID: 88382, CPUs: 8, workers: 7, maxCpuLoad: 6.4, minFreeMemoryPercent: 5%)
+[2026-07-08T11:03:06.148Z] [INFO] Claude Code headless mode available - AI workers enabled
+[2026-07-08T11:03:06.150Z] [INFO] Worker map deferred: CPU load too high: 12.79
+[2026-07-08T11:05:06.146Z] [INFO] Worker audit deferred: CPU load too high: 7.42
+[2026-07-08T11:07:06.146Z] [INFO] Worker optimize deferred: Memory too low: 0.4% free
+[2026-07-08T11:09:06.149Z] [INFO] Worker consolidate deferred: Memory too low: 0.9% free
+[2026-07-08T11:11:06.146Z] [INFO] Worker testgaps deferred: Memory too low: 0.5% free
+[2026-07-08T11:13:06.152Z] [INFO] Worker backup deferred: Memory too low: 0.5% free
+[2026-07-08T11:15:06.153Z] [INFO] Worker harness deferred: Memory too low: 0.7% free
+[2026-07-08T11:15:06.155Z] [INFO] Worker audit deferred: Memory too low: 0.7% free
+[2026-07-08T11:18:06.156Z] [INFO] Worker map deferred: Memory too low: 0.6% free
+[2026-07-08T11:22:06.160Z] [INFO] Worker optimize deferred: Memory too low: 0.5% free
+[2026-07-08T11:25:06.157Z] [INFO] Worker audit deferred: CPU load too high: 6.93
